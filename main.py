@@ -1,10 +1,13 @@
-"""What Your Smart Fridge Judges You For at 2 AM entry (v1 draft)."""
+"""What Your Smart Fridge Judges You For at 2 AM entry.
+
+Final group-chat line: fourth visit, same pad thai, unresolved feelings.
+"""
 
 import os
 
 LINE = (
-    "Fourth visit tonight; either grab the leftover pad Thai or admit "
-    "you are emotionally starving, not physically."
+    "Fourth 2 a.m. visit tonight, and still no new snacks - just the "
+    "same pad thai and your unresolved feelings."
 )
 
 LIMIT = 180
